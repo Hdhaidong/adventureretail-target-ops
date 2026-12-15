@@ -92,3 +92,10 @@ metadata:
 
 `C:\Users\HD\adventureretail-skills\skills\target-ops\examples\e2e-preresearch-pack.md`：输入 = 演练供应商档案 + 「已提交 Target+ 申请、未获邀」状态
 → 产出 = Target 上市预研包（含人工执行清单与口径声明）。复现检查点见样例尾部。
+
+## Sell-On 招商（2026-12-15 集成）
+
+- **一家一 skill**：公开仓 Hdhaidong/sell-on → skills/platforms/target-plus/SKILL.md（sell-on-target-plus）；平台候选数据 ⬜ 待核。
+- **通用流程**：线索 intake → 资质预审（自动规则）→ 入驻材料清单 → 招商邮件草稿（发件/回信 = ${CONTACT_EMAIL}，平台联系人 ⬜）→ 提交与审核跟踪（人工）→ 上线转本运营 agent。
+- **自动化边界**：本地自动化（预审/材料/草稿/台账）；SMTP 默认关闭（开启需用户确认）；不登录平台后台、不代提交。
+- 通用 skill：Hdhaidong/sell-on → skills/sell-on/SKILL.md；流水线脚本 scripts/sell-on-pipeline.ps1。
