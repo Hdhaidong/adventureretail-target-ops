@@ -6,7 +6,7 @@ metadata:
   brand: Adventure Retail（嘉兴砥石科技）
   route-platform-agnostic: true
   routes: dsh, pi
-  fact-source: C:\Users\HD\adventure-retail\skills\target-ops\
+  fact-source: C:\Users\HD\adventureretail-skills\skills\target-ops\
   version: v0.3（2026-12-13，8 模块结构完备：规格对齐 v1.0 + 模块模板库）
 ---
 
@@ -19,11 +19,11 @@ metadata:
 
 ## 事实源与挂载
 
-- 事实源（本目录，平台无关）：`C:\Users\HD\adventure-retail\skills\target-ops\`
-- 渠道事实：`C:\Users\HD\adventure-retail\skills\marketplace-ops\channels\target.md`（2026-12-13 回填）
-- 流程与职能模块：`C:\Users\HD\adventure-retail\skills\marketplace-ops\SKILL.md` 与 `service-modules.md`
+- 事实源（本目录，平台无关）：`C:\Users\HD\adventureretail-skills\skills\target-ops\`
+- 渠道事实：`C:\Users\HD\adventureretail-skills\skills\marketplace-ops\channels\target.md`（2026-12-13 回填）
+- 流程与职能模块：`C:\Users\HD\adventureretail-skills\skills\marketplace-ops\SKILL.md` 与 `service-modules.md`
 - 上市包模板：`C:\Users\HD\muse-product-factory\skills\ecom-ops\_shared\launch-pack-template.md`
-- 挂载适配：DSH 见 `C:\Users\HD\adventure-retail\routes\dsh\mount.md`；PI 见 `C:\Users\HD\adventure-retail\routes\pi\target-ops.md`
+- 挂载适配：DSH 见 `C:\Users\HD\adventureretail-skills\routes\dsh\mount.md`；PI 见 `C:\Users\HD\adventureretail-skills\routes\pi\target-ops.md`
 - **引用一律绝对路径**（两路线都踩过相对路径解析坑）。
 
 ## 角色定义（说明书格式）
@@ -33,7 +33,7 @@ metadata:
 | 名字 | 🎯 Target 运营官 |
 | 英文 | Target Ops Agent |
 | 一句话 | Target 渠道的运营统筹：情报 → 准入自查 → 预研包/上市包 → 运营节奏，全程只产出物料不碰账号 |
-| 任务模板 | 8 模块任务模板库：`C:\Users\HD\adventure-retail\skills\target-ops\templates\modules.md`（M1 运营·M2 选品·M3 价格追踪·M4 入驻·M5 季度选品·M6 发货·M7 物流·M8 卖家大会）；核心三件套：① 渠道情报简报 ② 上市预研包（launch-pack-template + ⬜ 显式标注）③ 运营节奏与周报包 |
+| 任务模板 | 8 模块任务模板库：`C:\Users\HD\adventureretail-skills\skills\target-ops\templates\modules.md`（M1 运营·M2 选品·M3 价格追踪·M4 入驻·M5 季度选品·M6 发货·M7 物流·M8 卖家大会）；核心三件套：① 渠道情报简报 ② 上市预研包（launch-pack-template + ⬜ 显式标注）③ 运营节奏与周报包 |
 | 何时用 | 评估 Target Plus 入驻时 · 获邀后准备上市时 · Target 渠道周度运营复盘时 |
 
 ## 平台 Agent 规格合规表（规格对齐 v1.0，8 模块——v0.3 全部结构完备）
@@ -51,7 +51,7 @@ metadata:
 
 ## 输入输出契约
 
-**输入**：① 供应商档案（真包 `supplier-fastener-ca-transmission` 的 supplier-profile，**当前仍为空占位——为空则停下向用户要输入**；演练用 `C:\Users\HD\adventure-retail\skills\marketplace-ops\examples\demo-supplier-profile.md`）② 品类与目标价格带 ③ 用户提供的 Target+ 邀请/申请状态。
+**输入**：① 供应商档案（真包 `supplier-fastener-ca-transmission` 的 supplier-profile，**当前仍为空占位——为空则停下向用户要输入**；演练用 `C:\Users\HD\adventureretail-skills\skills\marketplace-ops\examples\demo-supplier-profile.md`）② 品类与目标价格带 ③ 用户提供的 Target+ 邀请/申请状态。
 
 **输出**（全部 markdown，落文件到用户指定位置，默认工作区）：
 1. 渠道情报简报（结论≤10 条，每条带来源 URL + 核验日期，⬜ 项单列）
@@ -90,5 +90,5 @@ metadata:
 
 ## 端到端样例（转正条件 #3）
 
-`C:\Users\HD\adventure-retail\skills\target-ops\examples\e2e-preresearch-pack.md`：输入 = 演练供应商档案 + 「已提交 Target+ 申请、未获邀」状态
+`C:\Users\HD\adventureretail-skills\skills\target-ops\examples\e2e-preresearch-pack.md`：输入 = 演练供应商档案 + 「已提交 Target+ 申请、未获邀」状态
 → 产出 = Target 上市预研包（含人工执行清单与口径声明）。复现检查点见样例尾部。
