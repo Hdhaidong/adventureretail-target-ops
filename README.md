@@ -54,3 +54,8 @@
 ## 数据缺口（⬜ 如实）
 
 Target+ 佣金费率 / 审核周期 / 3P 类目限制与禁售清单 / 卖家侧履约 SLA 与退货成本 / 上架属性模板与图片规范 / 中国主体直接申请可行性（⚠️ 两条官方通道均为 U.S. 语境，维持 UNVERIFIED）。
+
+## 数据抓取（2026-12-15）
+
+- 链接清单：`data/links.target-plus.csv`（candidate，需人工核实）
+- 抓取：`powershell -ExecutionPolicy Bypass -File scripts\fetch-links.ps1 -Keyword "xxx"` → `data\snapshots\<日期>\` + `status.csv`（公开页、低频、无登录、无凭据）

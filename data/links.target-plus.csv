@@ -1,0 +1,6 @@
+id,label,url,use,status,note
+target-home,Target 首页,https://www.target.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+target-plus,Target Plus,https://www.target.com/plus,渠道页,candidate,需人工核实（2026-12-15 生成）
+target-partners,Target 合作伙伴/供应商门户,https://partners.target.com/,入驻/门户,candidate,需人工核实（2026-12-15 生成）
+target-search,Target 搜索（模板）,https://www.target.com/s?searchTerm={keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+target-help,Target 帮助,https://www.target.com/help,规则/退货,candidate,需人工核实（2026-12-15 生成）
